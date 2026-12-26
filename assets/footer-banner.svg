@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0d0f"/>
+      <stop offset="50%" stop-color="#121620"/>
+      <stop offset="100%" stop-color="#0c0d0f"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a6ce8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3a6ce8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34c47c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="76" rx="10" fill="url(#fbg)" stroke="#263042" stroke-width="1"/>
+  <rect x="1" y="0" width="1198" height="2" fill="url(#fline)"/>
+  <text x="600" y="34" text-anchor="middle"
+        font-family="'Cascadia Code', Consolas, 'SFMono-Regular', monospace"
+        font-size="13" fill="#b8c4d9">profile.zegasolutions.tech  ·  github.com/M-Owais-Arshad  ·  Pakistan</text>
+  <text x="600" y="55" text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        font-size="12" fill="#7c8aa3">Built for low-footprint, high-trust Linux defense &amp; resilient systems engineering.</text>
+</svg>
