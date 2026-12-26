@@ -1,94 +1,70 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" alt="Muhammad Owais — Cloud & Infrastructure Security Engineer" width="100%" />
+  <img src="assets/hero-banner.svg" alt="Muhammad Owais — Cloud & Infrastructure Security" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://profile.zegasolutions.tech/"><img src="https://img.shields.io/badge/Portfolio-profile.zegasolutions.tech-3a6ce8?style=flat-square&labelColor=14171f" alt="Portfolio" /></a>
-  <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/badge/Flagship-Zega_Guard_v1.0.0-34c47c?style=flat-square&labelColor=14171f" alt="Zega Guard v1.0.0" /></a>
-  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Solutions-zegasolutions.tech-2b313c?style=flat-square&labelColor=14171f" alt="zegasolutions.tech" /></a>
+  <a href="https://profile.zegasolutions.tech/"><img src="https://img.shields.io/badge/Portfolio-profile.zegasolutions.tech-3a6ce8?style=flat&labelColor=21262d" alt="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/badge/Flagship-Zega_Guard_v1.0.0-34c47c?style=flat&labelColor=21262d" alt="Zega Guard v1.0.0" /></a>&nbsp;&nbsp;
+  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Solutions-zegasolutions.tech-30363d?style=flat&labelColor=21262d" alt="zegasolutions.tech" /></a>
 </p>
 
 <br />
 
-## `01` &nbsp;Engineer Profile
-
-```yaml
-name: Muhammad Owais Arshad
-focus_track: Cloud & Infrastructure Security
-education: BS Cyber Security — SMIU, Karachi
-cloud_&_infra:
-  - AWS Lightsail, Microsoft Azure (ARM64 VMs), Cloudflare DNS & Edge
-  - Linux Workload Isolation (systemd cgroups, capabilities, UMask, SO_PEERCRED)
-  - Policy-Based Split-Routing (TPROXY), Multi-Cloud UDP Relays & Zero-Trust Firewalls
-flagship: https://github.com/M-Owais-Arshad/Zega-Guard
-portfolio: https://profile.zegasolutions.tech/
-location: Karachi, Pakistan
-```
-
-I design and ship lightweight, audited security and networking tooling for cloud Linux workloads — combining Zero-Trust access control, privilege-separated runtime isolation, and real-time SOC telemetry with zero bloat.
-
-<br />
-
-## `02` &nbsp;Flagship Spotlight — Zega Guard
-
 <p align="center">
-  <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/github/actions/workflow/status/M-Owais-Arshad/Zega-Guard/ci.yml?branch=main&style=flat-square&label=CI&labelColor=14171f&color=34c47c" alt="Zega Guard CI" /></a>
-  <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-3a6ce8?style=flat-square&labelColor=14171f" alt="Idle RAM under 45 MB" />
-  <img src="https://img.shields.io/badge/Auth-PBKDF2_600k-34c47c?style=flat-square&labelColor=14171f" alt="PBKDF2 600k" />
-  <img src="https://img.shields.io/badge/Isolation-SO__PEERCRED-3a6ce8?style=flat-square&labelColor=14171f" alt="SO_PEERCRED" />
-  <img src="https://img.shields.io/badge/Frontend-Zero_npm_%2F_CDN-2b313c?style=flat-square&labelColor=14171f" alt="Zero npm / CDN" />
+  BS Cyber Security student at <strong>SMIU, Karachi</strong> focused on <strong>Cloud &amp; Infrastructure Security</strong>.<br />
+  I build lightweight Linux security, Zero-Trust firewall, and multi-cloud networking tools across <strong>AWS</strong>, <strong>Azure</strong>, and <strong>Cloudflare</strong>.
+</p>
+
+---
+
+### Flagship — [Zega Guard](https://github.com/M-Owais-Arshad/Zega-Guard)
+
+<p align="left">
+  <a href="https://github.com/M-Owais-Arshad/Zega-Guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/M-Owais-Arshad/Zega-Guard/ci.yml?branch=main&style=flat&label=CI&labelColor=21262d&color=34c47c" alt="CI" /></a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-3a6ce8?style=flat&labelColor=21262d" alt="Idle RAM under 45 MB" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Auth-PBKDF2_600k-34c47c?style=flat&labelColor=21262d" alt="PBKDF2 600k" />
 </p>
 
 | Security Overview | Zero-Trust &amp; Telegram Recovery |
 | :---: | :---: |
-| <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/overview.png" alt="Zega Guard Security Overview" width="100%" /></a> | <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/zero-trust.png" alt="Zega Guard Zero-Trust & Telegram Recovery" width="100%" /></a> |
+| <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/overview.png" alt="Zega Guard Security Overview" width="100%" /></a> | <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/zero-trust.png" alt="Zega Guard Zero-Trust and Telegram Recovery" width="100%" /></a> |
 
-Real-time Linux SOC, inode-tracked log triage (`SSH` / `UFW` / `Fail2Ban` / `sudo` / `Nginx`), CVSS-weighted attack-path &amp; containment engine (`BFS` / `DFS` / `UCS` / `A*`), per-service &amp; full-server single-IP lockdown with a **60s Dead-Man's Switch**, and silent inline-button Telegram recovery. **[Explore Zega Guard →](https://github.com/M-Owais-Arshad/Zega-Guard)**
+Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead-Man's Switch, CVSS attack-path engine, and silent Telegram recovery (`Python` · `FastAPI` · `SQLite WAL` · `iptables` · `systemd`).
 
-<br />
+---
 
-## `03` &nbsp;Selected Engineering Work
+### More Work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/M-Owais-Arshad/Zega-Guard">Zega Guard</a></h3>
-      <p>Lightweight Linux SOC, Zero-Trust single-IP firewall controller (<code>ZEGA_GUARD_LOCK</code>), 60s Dead-Man's Switch, CVSS-weighted attack-path engine, and silent Telegram recovery.</p>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>Linux iptables</code> · <code>SQLite WAL</code> · <code>Systemd</code></p>
+    <td width="33%" valign="top">
+      <strong><a href="https://zegasolutions.tech/">Zega Cloud &amp; Network</a></strong><br />
+      AWS/Azure TPROXY split-routing, BBR tuning, and self-healing systemd daemons.
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://zegasolutions.tech/">Zega Cloud &amp; Network Tooling</a></h3>
-      <p>Production Linux networking &amp; automation suite including multi-cloud policy-based TPROXY split-routing across AWS &amp; Azure, kernel BBR tuning, and self-healing systemd daemons.</p>
-      <p><code>AWS</code> · <code>Azure</code> · <code>Linux Routing</code> · <code>WireGuard/Xray</code> · <code>Python Asyncio</code></p>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/M-Owais-Arshad/NetDesk">NetDesk</a></strong><br />
+      Full-duplex Java remote desktop and low-latency socket session station.
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/M-Owais-Arshad/NetDesk">NetDesk</a></h3>
-      <p>Full-duplex remote desktop and low-latency socket session station engineered for responsive networked control.</p>
-      <p><code>Java</code> · <code>TCP/UDP Sockets</code> · <code>Concurrency</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/M-Owais-Arshad/University-Projects">Systems &amp; Security Foundations</a></h3>
-      <p>Low-level C systems programming, memory management, data structures, and applied cryptography/security labs.</p>
-      <p><code>C</code> · <code>Data Structures</code> · <code>Algorithms</code></p>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/M-Owais-Arshad/University-Projects">Systems &amp; Security</a></strong><br />
+      Low-level C systems programming, memory management, and algorithms.
     </td>
   </tr>
 </table>
 
-<br />
+---
 
-## `04` &nbsp;Tech Stack &amp; Defensive Arsenal
+### Stack &amp; Focus
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,bash,c,java,js,linux,aws,azure,cloudflare,nginx,fastapi,sqlite,git,githubactions&theme=dark&perline=7" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,bash,c,java,js,linux,aws,azure,cloudflare,nginx,fastapi,sqlite,git,githubactions&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
-| Cloud &amp; Network Security | SOC &amp; Threat Detection | Workload &amp; App Hardening |
+| Cloud &amp; Network | SOC &amp; Detection | Linux Hardening |
 | :--- | :--- | :--- |
-| Multi-Cloud VPS Hardening (AWS / Azure) | Real-Time Inode-Tracked Log Triage | `systemd` cgroup &amp; Capability Sandboxing |
-| Zero-Trust Single-IP &amp; Port Lockdown | Brute-Force &amp; Scanner Burst Detection | `SO_PEERCRED` Privilege Separation |
-| Policy Routing, TPROXY &amp; `iptables`/`UFW` | CVSS Attack-Path &amp; Containment Analysis | PBKDF2 Auth, Strict CSP &amp; Zero-XSS UI |
+| AWS, Azure &amp; Cloudflare | Inode-tracked log triage | `systemd` cgroup isolation |
+| Single-IP &amp; port lockdown | Brute-force &amp; burst detection | `SO_PEERCRED` separation |
+| TPROXY &amp; `iptables` / `UFW` | CVSS attack-path analysis | PBKDF2, strict CSP &amp; zero XSS |
 
 <br />
 
