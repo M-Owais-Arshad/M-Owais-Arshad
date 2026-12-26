@@ -15,71 +15,87 @@
 
 ---
 
-### Flagship — [Zega Guard](https://github.com/M-Owais-Arshad/Zega-Guard)
+<h3 align="center">Flagship — <a href="https://github.com/M-Owais-Arshad/Zega-Guard">Zega Guard</a></h3>
 
-<p>
+<p align="center">
   <a href="https://github.com/M-Owais-Arshad/Zega-Guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/M-Owais-Arshad/Zega-Guard/ci.yml?branch=main&style=flat&label=CI&labelColor=21262d&color=34c47c" alt="CI" /></a>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-3a6ce8?style=flat&labelColor=21262d" alt="Idle RAM under 45 MB" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Zero--Trust-Single--IP_Firewall-34c47c?style=flat&labelColor=21262d" alt="Zero-Trust Single-IP Firewall" />
 </p>
 
-| Security Overview | Zero-Trust &amp; Telegram Recovery |
-| :---: | :---: |
-| <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/overview.png" alt="Zega Guard Security Overview" width="100%" /></a> | <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/zero-trust.png" alt="Zega Guard Zero-Trust and Telegram Recovery" width="100%" /></a> |
+<div align="center">
+<table>
+  <tr>
+    <th align="center">Security Overview</th>
+    <th align="center">Zero-Trust &amp; Telegram Recovery</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/overview.png" alt="Zega Guard Security Overview" width="100%" /></a></td>
+    <td align="center"><a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://raw.githubusercontent.com/M-Owais-Arshad/Zega-Guard/main/docs/screenshots/zero-trust.png" alt="Zega Guard Zero-Trust and Telegram Recovery" width="100%" /></a></td>
+  </tr>
+</table>
+</div>
 
-Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead-Man's Switch, CVSS attack-path engine, and silent Telegram recovery (`Python` · `FastAPI` · `SQLite WAL` · `iptables` · `systemd`).
+<p align="center">
+  Real-time Linux SOC, single-IP firewall controller (<code>ZEGA_GUARD_LOCK</code>), 60s Dead-Man's Switch, CVSS attack-path engine, and silent Telegram recovery.<br />
+  <code>Python</code> · <code>FastAPI</code> · <code>SQLite WAL</code> · <code>iptables</code> · <code>systemd</code>
+</p>
 
 ---
 
-### More Work
+<h3 align="center">More Work</h3>
 
+<div align="center">
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://zegasolutions.tech/">Zega Cloud &amp; Network</a></strong><br />
       AWS/Azure TPROXY split-routing, BBR tuning, and self-healing systemd daemons.
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
       <strong><a href="https://github.com/M-Owais-Arshad/NetDesk">NetDesk</a></strong><br />
       Full-duplex Java remote desktop and low-latency socket session station.
     </td>
-    <td width="34%" valign="top">
+    <td width="34%" align="center" valign="top">
       <strong><a href="https://github.com/M-Owais-Arshad/University-Projects">Systems &amp; Security</a></strong><br />
       Low-level C systems programming, memory management, and algorithms.
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
-### Stack &amp; Focus
+<h3 align="center">Stack &amp; Focus</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,bash,c,java,js,linux,aws,azure,cloudflare,nginx,fastapi,sqlite,git,githubactions&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
+<div align="center">
 <table width="100%">
   <tr>
-    <th width="33%" align="left">Cloud &amp; Network</th>
-    <th width="33%" align="left">SOC &amp; Detection</th>
-    <th width="34%" align="left">Linux Hardening</th>
+    <th width="33%" align="center">Cloud &amp; Network</th>
+    <th width="33%" align="center">SOC &amp; Detection</th>
+    <th width="34%" align="center">Linux Hardening</th>
   </tr>
   <tr>
-    <td align="left">AWS, Azure &amp; Cloudflare</td>
-    <td align="left">Inode-tracked log triage</td>
-    <td align="left"><code>systemd</code> cgroup isolation</td>
+    <td align="center">AWS, Azure &amp; Cloudflare</td>
+    <td align="center">Inode-tracked log triage</td>
+    <td align="center"><code>systemd</code> cgroup isolation</td>
   </tr>
   <tr>
-    <td align="left">Single-IP &amp; port lockdown</td>
-    <td align="left">Brute-force &amp; burst detection</td>
-    <td align="left"><code>SO_PEERCRED</code> separation</td>
+    <td align="center">Single-IP &amp; port lockdown</td>
+    <td align="center">Brute-force &amp; burst detection</td>
+    <td align="center"><code>SO_PEERCRED</code> separation</td>
   </tr>
   <tr>
-    <td align="left">TPROXY &amp; <code>iptables</code> / <code>UFW</code></td>
-    <td align="left">CVSS attack-path analysis</td>
-    <td align="left">PBKDF2, strict CSP &amp; zero XSS</td>
+    <td align="center">TPROXY &amp; <code>iptables</code> / <code>UFW</code></td>
+    <td align="center">CVSS attack-path analysis</td>
+    <td align="center">PBKDF2, strict CSP &amp; zero XSS</td>
   </tr>
 </table>
+</div>
 
 <p align="center">
   <img src="assets/footer-banner.svg" alt="Muhammad Owais — profile.zegasolutions.tech" width="100%" />
