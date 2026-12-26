@@ -53,7 +53,7 @@
       AWS/Azure TPROXY split-routing, BBR tuning, and self-healing systemd daemons.
     </td>
     <td width="33%" align="center" valign="top">
-      <strong><a href="https://github.com/M-Owais-Arshad/NetDesk">NetDesk</a></strong><br />
+      <strong><a href="https://github.com/M-Owais-Arshad/Zega-NetDesk">Zega-NetDesk</a></strong><br />
       Full-duplex Java remote desktop and low-latency socket session station.
     </td>
     <td width="34%" align="center" valign="top">
