@@ -74,13 +74,13 @@
 
       <!-- Subtitle -->
       <text x="2" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="19" font-weight="500" fill="#9fb0cc">Cybersecurity &amp; Systems Engineer  ·  Zero-Trust  ·  Linux Defense</text>
+            font-size="18.5" font-weight="500" fill="#9fb0cc">Cloud &amp; Infrastructure Security  ·  Zero-Trust Networking  ·  Linux Hardening</text>
 
       <!-- Status pill -->
-      <rect x="0" y="168" width="320" height="32" rx="16" fill="#12211b" stroke="#285942" stroke-width="1"/>
+      <rect x="0" y="168" width="356" height="32" rx="16" fill="#12211b" stroke="#285942" stroke-width="1"/>
       <circle cx="18" cy="184" r="4.5" fill="#34c47c"/>
       <text x="31" y="188.5" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', monospace"
-            font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#7be0ad">BUILDING PRODUCTION SECURITY TOOLS</text>
+            font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#7be0ad">BUILDING CLOUD &amp; LINUX SECURITY SYSTEMS</text>
     </g>
 
     <!-- Subtle bottom accent line -->
