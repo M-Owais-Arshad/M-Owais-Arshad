@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://profile.zegasolutions.tech/"><img src="https://img.shields.io/badge/Portfolio-profile.zegasolutions.tech-3a6ce8?style=flat&labelColor=21262d" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/badge/Flagship-Zega_Guard_v1.0.0-3a6ce8?style=flat&labelColor=21262d" alt="Zega Guard v1.0.0" /></a>&nbsp;&nbsp;
-  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Website-zegasolutions.tech-3a6ce8?style=flat&labelColor=21262d" alt="Website" /></a>
+  <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/badge/Flagship-Zega_Guard_v1.0.0-34c47c?style=flat&labelColor=21262d" alt="Zega Guard v1.0.0" /></a>&nbsp;&nbsp;
+  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Website-zegasolutions.tech-445973?style=flat&labelColor=21262d" alt="Website" /></a>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 <h3 align="center">Flagship — <a href="https://github.com/M-Owais-Arshad/Zega-Guard">Zega Guard</a></h3>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-3a6ce8?style=flat&labelColor=21262d" alt="Idle RAM under 45 MB" />&nbsp;&nbsp;
   <a href="https://github.com/M-Owais-Arshad/Zega-Guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/M-Owais-Arshad/Zega-Guard/ci.yml?branch=main&style=flat&label=CI&labelColor=21262d&color=34c47c" alt="CI" /></a>&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-303c4d?style=flat&labelColor=21262d" alt="Idle RAM under 45 MB" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Firewall-Zero--Trust-303c4d?style=flat&labelColor=21262d" alt="Zero-Trust Firewall" />
+  <img src="https://img.shields.io/badge/Firewall-Zero--Trust-445973?style=flat&labelColor=21262d" alt="Zero-Trust Firewall" />
 </p>
 
 <div align="center">
