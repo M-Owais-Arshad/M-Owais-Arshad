@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Muhammad Owais - Cybersecurity and Systems Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Muhammad Owais - Cloud and Infrastructure Security">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0c0d0f"/>
       <stop offset="55%" stop-color="#111318"/>
       <stop offset="100%" stop-color="#0d111a"/>
     </linearGradient>
-    <radialGradient id="glowBlue" cx="78%" cy="48%" r="42%">
+    <radialGradient id="glowBlue" cx="82%" cy="50%" r="44%">
       <stop offset="0%" stop-color="#3a6ce8" stop-opacity="0.28"/>
       <stop offset="60%" stop-color="#214bc4" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#0c0d0f" stop-opacity="0"/>
@@ -24,67 +24,60 @@
       <stop offset="0%" stop-color="#4d7df0"/>
       <stop offset="100%" stop-color="#1f42a6"/>
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#3a4559" fill-opacity="0.35"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#3a4559" fill-opacity="0.34"/>
     </pattern>
     <clipPath id="cardClip">
-      <rect width="1200" height="320" rx="14" ry="14"/>
+      <rect width="900" height="250" rx="12" ry="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
-    <rect width="1200" height="320" fill="url(#glowBlue)"/>
-    <rect width="1200" height="320" fill="url(#glowGreen)"/>
+    <rect width="900" height="250" fill="url(#bg)"/>
+    <rect width="900" height="250" fill="url(#grid)"/>
+    <rect width="900" height="250" fill="url(#glowBlue)"/>
+    <rect width="900" height="250" fill="url(#glowGreen)"/>
 
     <!-- Radar / Zero-Trust motif on right -->
-    <g transform="translate(955,160)">
-      <circle r="138" fill="none" stroke="#23324d" stroke-width="1"/>
-      <circle r="102" fill="none" stroke="#2a3f66" stroke-width="1" stroke-dasharray="4 6"/>
-      <circle r="68" fill="none" stroke="#3a6ce8" stroke-width="1.2" stroke-opacity="0.55"/>
-      <line x1="-150" y1="0" x2="150" y2="0" stroke="#22304a" stroke-width="1"/>
-      <line x1="0" y1="-150" x2="0" y2="150" stroke="#22304a" stroke-width="1"/>
+    <g transform="translate(742,125)">
+      <circle r="106" fill="none" stroke="#23324d" stroke-width="1"/>
+      <circle r="78" fill="none" stroke="#2a3f66" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle r="52" fill="none" stroke="#3a6ce8" stroke-width="1.2" stroke-opacity="0.58"/>
+      <line x1="-116" y1="0" x2="116" y2="0" stroke="#22304a" stroke-width="1"/>
+      <line x1="0" y1="-116" x2="0" y2="116" stroke="#22304a" stroke-width="1"/>
 
-      <!-- Orbital nodes -->
-      <circle cx="-72" cy="-72" r="4" fill="#3a6ce8"/>
-      <circle cx="-72" cy="-72" r="9" fill="#3a6ce8" fill-opacity="0.22"/>
-      <circle cx="102" cy="0" r="4" fill="#34c47c"/>
-      <circle cx="102" cy="0" r="9" fill="#34c47c" fill-opacity="0.22"/>
-      <circle cx="-38" cy="95" r="3.5" fill="#7cb0ff"/>
+      <circle cx="-55" cy="-55" r="3.5" fill="#3a6ce8"/>
+      <circle cx="-55" cy="-55" r="8" fill="#3a6ce8" fill-opacity="0.22"/>
+      <circle cx="78" cy="0" r="3.5" fill="#34c47c"/>
+      <circle cx="78" cy="0" r="8" fill="#34c47c" fill-opacity="0.22"/>
+      <circle cx="-28" cy="73" r="3" fill="#7cb0ff"/>
 
-      <!-- Center minimal shield -->
-      <path d="M0 -34 L28 -22 L28 3 C28 22 14 34 0 40 C-14 34 -28 22 -28 3 L-28 -22 Z"
-            fill="url(#shieldGrad)" fill-opacity="0.18" stroke="#4d7df0" stroke-width="2"/>
-      <path d="M-10 2 L-3 9 L12 -7" fill="none" stroke="#34c47c" stroke-width="3"
+      <path d="M0 -28 L23 -18 L23 3 C23 19 11 29 0 34 C-11 29 -23 19 -23 3 L-23 -18 Z"
+            fill="url(#shieldGrad)" fill-opacity="0.18" stroke="#4d7df0" stroke-width="1.9"/>
+      <path d="M-8 2 L-2 8 L10 -6" fill="none" stroke="#34c47c" stroke-width="2.6"
             stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
     <!-- Left typography block -->
-    <g transform="translate(68,66)">
-      <!-- Terminal breadcrumb -->
-      <rect x="0" y="0" width="218" height="28" rx="6" fill="#161b26" stroke="#2e3b52" stroke-width="1"/>
-      <circle cx="15" cy="14" r="4" fill="#34c47c"/>
+    <g transform="translate(52,44)">
+      <rect x="0" y="0" width="212" height="28" rx="6" fill="#161b26" stroke="#2e3b52" stroke-width="1"/>
+      <circle cx="15" cy="14" r="3.8" fill="#34c47c"/>
       <text x="27" y="18.5" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', monospace"
-            font-size="12.5" fill="#a6b6d4">owais@zega:~$ whoami</text>
+            font-size="13" fill="#b4c3de">owais@zega:~$ whoami</text>
 
-      <!-- Name -->
-      <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="56" font-weight="700" letter-spacing="-1.5" fill="#f0f4fc">Muhammad Owais</text>
+      <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+            font-size="48" font-weight="700" letter-spacing="-1.2" fill="#f0f4fc">Muhammad Owais</text>
 
-      <!-- Subtitle -->
-      <text x="2" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
-            font-size="18.5" font-weight="500" fill="#9fb0cc">Cloud &amp; Infrastructure Security  ·  Zero-Trust Networking  ·  Linux Hardening</text>
+      <text x="1" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+            font-size="16" font-weight="500" fill="#a4b4cf">Cloud &amp; Infrastructure Security  ·  Zero-Trust Networking  ·  Linux Hardening</text>
 
-      <!-- Status pill -->
-      <rect x="0" y="168" width="368" height="32" rx="16" fill="#12211b" stroke="#285942" stroke-width="1"/>
-      <circle cx="18" cy="184" r="4.5" fill="#34c47c"/>
-      <text x="31" y="188.5" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', monospace"
-            font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#7be0ad">BUILDING CLOUD &amp; LINUX SECURITY SYSTEMS</text>
+      <rect x="0" y="138" width="322" height="30" rx="15" fill="#12211b" stroke="#285942" stroke-width="1"/>
+      <circle cx="17" cy="153" r="4" fill="#34c47c"/>
+      <text x="29" y="157" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', monospace"
+            font-size="11" font-weight="600" letter-spacing="0.4" fill="#7be0ad">BUILDING CLOUD &amp; LINUX SECURITY SYSTEMS</text>
     </g>
 
-    <!-- Subtle bottom accent line -->
-    <rect x="0" y="317" width="1200" height="3" fill="url(#accentLine)"/>
+    <rect x="0" y="247" width="900" height="3" fill="url(#accentLine)"/>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" ry="14" fill="none" stroke="#283142" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="12" ry="12" fill="none" stroke="#283142" stroke-width="1"/>
 </svg>

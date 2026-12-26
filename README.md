@@ -35,7 +35,7 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
 
 ### More Work
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" valign="top">
       <strong><a href="https://zegasolutions.tech/">Zega Cloud &amp; Network</a></strong><br />
@@ -45,7 +45,7 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
       <strong><a href="https://github.com/M-Owais-Arshad/NetDesk">NetDesk</a></strong><br />
       Full-duplex Java remote desktop and low-latency socket session station.
     </td>
-    <td width="33%" valign="top">
+    <td width="34%" valign="top">
       <strong><a href="https://github.com/M-Owais-Arshad/University-Projects">Systems &amp; Security</a></strong><br />
       Low-level C systems programming, memory management, and algorithms.
     </td>
@@ -60,11 +60,28 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
   <img src="https://skillicons.dev/icons?i=py,bash,c,java,js,linux,aws,azure,cloudflare,nginx,fastapi,sqlite,git,githubactions&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
-| Cloud &amp; Network | SOC &amp; Detection | Linux Hardening |
-| :--- | :--- | :--- |
-| AWS, Azure &amp; Cloudflare | Inode-tracked log triage | `systemd` cgroup isolation |
-| Single-IP &amp; port lockdown | Brute-force &amp; burst detection | `SO_PEERCRED` separation |
-| TPROXY &amp; `iptables` / `UFW` | CVSS attack-path analysis | PBKDF2, strict CSP &amp; zero XSS |
+<table width="100%">
+  <tr>
+    <th width="33%" align="left">Cloud &amp; Network</th>
+    <th width="33%" align="left">SOC &amp; Detection</th>
+    <th width="34%" align="left">Linux Hardening</th>
+  </tr>
+  <tr>
+    <td>AWS, Azure &amp; Cloudflare</td>
+    <td>Inode-tracked log triage</td>
+    <td><code>systemd</code> cgroup isolation</td>
+  </tr>
+  <tr>
+    <td>Single-IP &amp; port lockdown</td>
+    <td>Brute-force &amp; burst detection</td>
+    <td><code>SO_PEERCRED</code> separation</td>
+  </tr>
+  <tr>
+    <td>TPROXY &amp; <code>iptables</code> / <code>UFW</code></td>
+    <td>CVSS attack-path analysis</td>
+    <td>PBKDF2, strict CSP &amp; zero XSS</td>
+  </tr>
+</table>
 
 <br />
 
