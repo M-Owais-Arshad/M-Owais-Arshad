@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://profile.zegasolutions.tech/"><img src="https://img.shields.io/badge/Portfolio-profile.zegasolutions.tech-3a6ce8?style=flat&labelColor=21262d" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="https://github.com/M-Owais-Arshad/Zega-Guard"><img src="https://img.shields.io/badge/Flagship-Zega_Guard_v1.0.0-34c47c?style=flat&labelColor=21262d" alt="Zega Guard v1.0.0" /></a>&nbsp;&nbsp;
-  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Solutions-zegasolutions.tech-30363d?style=flat&labelColor=21262d" alt="zegasolutions.tech" /></a>
+  <a href="https://zegasolutions.tech/"><img src="https://img.shields.io/badge/Website-zegasolutions.tech-30363d?style=flat&labelColor=21262d" alt="Website" /></a>
 </p>
 
 <br />
@@ -19,10 +19,10 @@
 
 ### Flagship — [Zega Guard](https://github.com/M-Owais-Arshad/Zega-Guard)
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/M-Owais-Arshad/Zega-Guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/M-Owais-Arshad/Zega-Guard/ci.yml?branch=main&style=flat&label=CI&labelColor=21262d&color=34c47c" alt="CI" /></a>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Idle_RAM-%3C_45_MB-3a6ce8?style=flat&labelColor=21262d" alt="Idle RAM under 45 MB" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Auth-PBKDF2_600k-34c47c?style=flat&labelColor=21262d" alt="PBKDF2 600k" />
+  <img src="https://img.shields.io/badge/Zero--Trust-Single--IP_Firewall-34c47c?style=flat&labelColor=21262d" alt="Zero-Trust Single-IP Firewall" />
 </p>
 
 | Security Overview | Zero-Trust &amp; Telegram Recovery |
@@ -35,6 +35,7 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
 
 ### More Work
 
+<div align="center">
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
@@ -51,6 +52,7 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
@@ -60,28 +62,30 @@ Real-time Linux SOC, single-IP firewall controller (`ZEGA_GUARD_LOCK`), 60s Dead
   <img src="https://skillicons.dev/icons?i=py,bash,c,java,js,linux,aws,azure,cloudflare,nginx,fastapi,sqlite,git,githubactions&theme=dark&perline=7" alt="Tech Stack" />
 </p>
 
+<div align="center">
 <table width="100%">
   <tr>
-    <th width="33%" align="left">Cloud &amp; Network</th>
-    <th width="33%" align="left">SOC &amp; Detection</th>
-    <th width="34%" align="left">Linux Hardening</th>
+    <th width="33%" align="center">Cloud &amp; Network</th>
+    <th width="33%" align="center">SOC &amp; Detection</th>
+    <th width="34%" align="center">Linux Hardening</th>
   </tr>
   <tr>
-    <td>AWS, Azure &amp; Cloudflare</td>
-    <td>Inode-tracked log triage</td>
-    <td><code>systemd</code> cgroup isolation</td>
+    <td align="center">AWS, Azure &amp; Cloudflare</td>
+    <td align="center">Inode-tracked log triage</td>
+    <td align="center"><code>systemd</code> cgroup isolation</td>
   </tr>
   <tr>
-    <td>Single-IP &amp; port lockdown</td>
-    <td>Brute-force &amp; burst detection</td>
-    <td><code>SO_PEERCRED</code> separation</td>
+    <td align="center">Single-IP &amp; port lockdown</td>
+    <td align="center">Brute-force &amp; burst detection</td>
+    <td align="center"><code>SO_PEERCRED</code> separation</td>
   </tr>
   <tr>
-    <td>TPROXY &amp; <code>iptables</code> / <code>UFW</code></td>
-    <td>CVSS attack-path analysis</td>
-    <td>PBKDF2, strict CSP &amp; zero XSS</td>
+    <td align="center">TPROXY &amp; <code>iptables</code> / <code>UFW</code></td>
+    <td align="center">CVSS attack-path analysis</td>
+    <td align="center">PBKDF2, strict CSP &amp; zero XSS</td>
   </tr>
 </table>
+</div>
 
 <br />
 
